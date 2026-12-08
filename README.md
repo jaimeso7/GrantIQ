@@ -1,5 +1,7 @@
 # GrantIQ
 
+Read [How This Works?](HOW-THIS-WORKS.md) for a step-by-step workspace tutorial, also available from the app sidebar.
+
 A free grant discovery and matching MVP for **Vision Is Priceless**. FastAPI, SQLAlchemy, SQLite, Jinja2, and a local SentenceTransformer model. No paid AI service, grant subscription, vector database, or frontend build system is required.
 
 ## Start locally
@@ -273,7 +275,7 @@ The public repository contains application code and safe starter configuration. 
 
 Without private configuration files, the app uses config/examples/: a small public keyword vocabulary and empty prospect/funder registers. To add your own research, copy those templates into config/ and edit the local copies. These filenames are ignored by Git. Adding a funder register later still triggers its initial import; empty public defaults do not consume that import.
 
-The /research page shows actual configured counts and only links installed reference PDFs. The /sprint-review route displays a public architecture overview when a local presentation is absent. Internal meeting handouts return 404 when not installed.
+The /research page shows actual configured counts and only links installed reference PDFs. The /how-this-works route displays the workspace tutorial; old /sprint-review bookmarks redirect there. Internal meeting handouts return 404 when not installed.
 
 ## Development
 
