@@ -1,5 +1,7 @@
 # GrantIQ
 
+For a plain-language tour of the complete workspace, read **[How This Works?](HOW-THIS-WORKS.md)**.
+
 Grant discovery, explainable matching, and staff pipeline management. The primary web application now runs **natively on Node.js**, with Express and PostgreSQL for Railway hosting. It does not launch Python or require a paid AI service.
 
 ## Run on a computer
