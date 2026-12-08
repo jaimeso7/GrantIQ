@@ -91,16 +91,27 @@ def test_bulk_rescore_fetches_relationships_in_batches(factory, record):
 
 def test_presentation_routes_and_access_controls(client, tmp_path, monkeypatch):
     from grantiq.app.routes import presentation
+    import json
+    guide = json.loads((presentation.ROOT / "config" / "workspace-guide.json").read_text(encoding="utf-8"))
+    (tmp_path / "config").mkdir(exist_ok=True)
+    (tmp_path / "config" / "workspace-guide.json").write_text(json.dumps(guide), encoding="utf-8")
     monkeypatch.setattr(presentation, "ROOT", tmp_path)
     docs = tmp_path / "docs"
     docs.mkdir()
     (docs / "public-overview.html").write_text("<h1>Public overview</h1>", encoding="utf-8")
-    assert client.get("/sprint-review").status_code == 200
+    response = client.get("/how-this-works")
+    assert response.status_code == 200
+    assert "How This Works?" in response.text
+    assert "Jaime Soto and Ethan Chuang" in response.text
+    assert "Sprint review" not in response.text
+    redirect = client.get("/sprint-review", follow_redirects=False)
+    assert redirect.status_code == 302
+    assert redirect.headers["location"] == "/how-this-works"
     assert client.get("/sprint-review/handout").status_code == 404
     (docs / "sprint-review.pdf").write_bytes(b"%PDF-test-fixture")
     assert client.get("/sprint-review/handout").content.startswith(b"%PDF")
     assert client.get("/sprint-review/other-file").status_code == 404
     client.app.state.password = "test-only-password"
-    for path in ("/sprint-review", "/sprint-review/handout"):
+    for path in ("/how-this-works", "/sprint-review", "/sprint-review/handout"):
         response = client.get(path, follow_redirects=False)
         assert response.status_code == 303 and response.headers["location"] == "/login"

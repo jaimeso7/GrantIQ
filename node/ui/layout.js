@@ -51,7 +51,7 @@ export function layout(
             <span class="workspace-avatar">${icon('building')}</span>
             <div><small>YOUR ORGANIZATION</small><strong>${esc(organization)}</strong></div>
           </div>
-          <a class="nav-item" href="/sprint-review">${icon('grid')}<span>Sprint review</span></a>
+          <a class="nav-item" href="/how-this-works">${icon('grid')}<span>How This Works?</span></a>
           <p class="nav-label">WORKSPACE</p>
           <nav aria-label="Main navigation">${nav}</nav>
           <div class="sidebar-bottom">

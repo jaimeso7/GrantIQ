@@ -7,6 +7,7 @@ RUN npm ci --omit=dev
 # Copy only application source and public starter configuration, never private research/data.
 COPY node ./node
 COPY config/organization.yaml ./config/organization.yaml
+COPY config/workspace-guide.json ./config/workspace-guide.json
 COPY config/examples ./config/examples
 ENV GRANTIQ_MODEL_CACHE=/app/models
 # Bake the public MiniLM model into the image so redeployments need no writable model volume.

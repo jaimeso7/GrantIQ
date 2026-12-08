@@ -61,7 +61,7 @@ test('all public workflow pages render with escaping', async (t) => {
     '/watch',
     '/grants/1',
     '/grants/1/verify',
-    '/sprint-review',
+    '/how-this-works',
   ]) {
     const { r, text } = await f.get(path);
     assert.equal(r.status, 200, path);
@@ -209,4 +209,18 @@ test('foundation lead review and conversion preserve evidence boundaries and ded
   assert.equal(s.grants[0].assessment.provisional, true);
   assert.equal(s.discoveryLeads[0].notes, 'Ask about eligibility');
   assert.equal(s.discoveryLeads[0].disposition, 'Converted');
+});
+
+test('tutorial replaces the meeting navigation, preserves old bookmarks and requires sign-in', async (t) => {
+  const f = await fixture(t);
+  const page = await f.get('/how-this-works');
+  assert.equal(page.r.status, 200);
+  assert.match(page.text, /How This Works\?/);
+  assert.match(page.text, /Jaime Soto and Ethan Chuang/);
+  assert.ok(!page.text.includes('Sprint review'));
+  const old = await f.get('/sprint-review');
+  assert.equal(old.r.status, 302);
+  assert.equal(old.r.headers.get('location'), '/how-this-works');
+  const locked = await fixture(t, 'test-password');
+  assert.equal((await locked.get('/how-this-works')).r.status, 303);
 });
