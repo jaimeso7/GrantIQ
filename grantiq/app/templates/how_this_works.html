@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block title %}How This Works?{% endblock %}
+{% block breadcrumb %}How This Works?{% endblock %}
+{% block content %}
+<section class="page-heading"><div><p class="eyebrow">YOUR GUIDE TO GRANTIQ</p><h1>{{ guide.title }}</h1><p class="lede">{{ guide.intro }}</p></div></section>
+<nav class="panel" aria-label="Tutorial contents"><h2>Find your next step</h2><ol>{% for section in guide.sections %}<li><a href="#{{ section.id }}">{{ section.title }}</a></li>{% endfor %}</ol></nav>
+{% for section in guide.sections %}
+<section class="panel" id="{{ section.id }}"><h2>{{ section.title }}</h2>
+{% for paragraph in section.paragraphs %}<p>{{ paragraph }}</p>{% endfor %}
+{% if section.steps %}<ol>{% for step in section.steps %}<li>{{ step }}</li>{% endfor %}</ol>{% endif %}
+{% if section.link %}<p><a class="button button-secondary" href="{{ section.link.href }}">{{ section.link.label }}</a></p>{% endif %}
+</section>
+{% endfor %}
+<section class="panel" id="credits"><h2>Credits</h2><ul>{% for credit in guide.credits %}<li><strong>{{ credit.name }}</strong> — {{ credit.role }}</li>{% endfor %}</ul></section>
+{% endblock %}

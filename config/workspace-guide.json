@@ -1,0 +1,208 @@
+{
+  "title": "How This Works?",
+  "intro": "A step-by-step guide to finding funding and keeping your team organized in GrantIQ. Start with your organization profile, investigate promising funders, and track the opportunities you decide to pursue.",
+  "sections": [
+    {
+      "id": "start",
+      "title": "1. Start with your organization profile",
+      "paragraphs": [
+        "Think of this as telling GrantIQ what a good opportunity looks like. Your mission, programs, service area, people served, and funding needs guide the search and matching.",
+        "Keep existing funder relationships and exclusions current. A familiar funder can still matter for a renewal even when you do not want it presented as a new discovery."
+      ],
+      "steps": [
+        "Open Organization profile from the sidebar.",
+        "Check your mission, programs, locations, populations, and preferred funding amounts.",
+        "Save any changes before reviewing the results."
+      ],
+      "link": {
+        "href": "/settings",
+        "label": "Open Organization profile"
+      }
+    },
+    {
+      "id": "discover",
+      "title": "2. Explore Discover grants",
+      "paragraphs": [
+        "Discover brings together the information already collected in your workspace. Use the search box and filters to narrow the results, then open an entry to understand it.",
+        "Where the 990 foundations and Grant opportunities tabs are available, use foundations to find organizations worth researching and opportunities to review particular funding programs. Dashboard counts describe stored records, not every grant available online."
+      ],
+      "steps": [
+        "Choose what you want to investigate: a funder or a particular opportunity.",
+        "Filter by the options shown, such as location, relationship, match, or deadline.",
+        "Open a promising result rather than deciding from the score alone."
+      ],
+      "link": {
+        "href": "/",
+        "label": "Open Discover grants"
+      }
+    },
+    {
+      "id": "foundations",
+      "title": "3. Use foundation records to build a shortlist",
+      "paragraphs": [
+        "A Form 990 or 990-PF is a nonprofit tax filing. Past grants can show who a funder supported, where recipients were located, and what the money was for. That helps you spot foundations with relevant giving history.",
+        "A giving-match score compares past grant purposes with your programs. It is not the same as an opportunity fit score, and neither is your chance of winning funding.",
+        "Relationship labels help distinguish new prospects from familiar funders. A filing or application-policy label may be historical: confirm the current instructions on the funder’s website."
+      ],
+      "steps": [
+        "Look for relevant giving, service-area overlap, and useful past grant examples.",
+        "Review existing relationships before treating a foundation as a new prospect.",
+        "Find its official guidelines and check whether it accepts applications or requires an invitation.",
+        "Record a practical next step, such as verifying a cycle or discussing an introduction."
+      ],
+      "link": null
+    },
+    {
+      "id": "opportunity",
+      "title": "4. Check an opportunity before spending time on it",
+      "paragraphs": [
+        "An opportunity is a specific funding program. Open its detail page to read the description, eligible applicants, location restrictions, amount, deadline, and source links.",
+        "The fit score helps prioritize research. It considers mission, geography, people served, funding needs, and other available information. Read the score breakdown shown for that opportunity. A high score is not approval or a funding guarantee.",
+        "Unknown or provisional information still needs checking. An old deadline does not establish a current opening."
+      ],
+      "steps": [
+        "Confirm that your organization and service area qualify.",
+        "Check the current application deadline and what expenses the grant will cover.",
+        "Look for a letter of inquiry (LOI), invitation, matching-funds requirement, or other first step.",
+        "Use the official source link to verify details before moving forward."
+      ],
+      "link": null
+    },
+    {
+      "id": "evidence",
+      "title": "5. Record the facts you have verified",
+      "paragraphs": [
+        "The verification form lets the team distinguish collected information from facts someone has checked. It keeps an evidence link, reviewer, notes, and an expiry date.",
+        "If the source changes or a review expires, check the facts again. The app preserves review history; a saved review is not permanent proof that the rules have stayed the same."
+      ],
+      "steps": [
+        "Open Verify source facts from an opportunity.",
+        "Select only the facts you have checked against official evidence.",
+        "Add the evidence link, your name, notes, and review expiry, then save."
+      ],
+      "link": null
+    },
+    {
+      "id": "pipeline",
+      "title": "6. Use My pipeline to organize the work",
+      "paragraphs": [
+        "The pipeline is your team’s working list. Move an opportunity through Discovered, Reviewing, Interested, Applying, and Submitted; record Awarded, Rejected, or Skipped when appropriate. Staff choose the stage.",
+        "Use the available fields for an assignee, notes, requested amount, deadlines, submission date, and outcome. Where preparation hours and project-angle fields are available, treat them as your team’s estimates and plans.",
+        "GrantIQ does not submit an application or contact a funder when you save a pipeline entry."
+      ],
+      "steps": [
+        "Save an opportunity you want the team to consider.",
+        "Assign an owner and write a clear next action.",
+        "Update the stage and notes as work progresses.",
+        "Record the result so the team can learn from it."
+      ],
+      "link": {
+        "href": "/pipeline",
+        "label": "Open My pipeline"
+      }
+    },
+    {
+      "id": "research",
+      "title": "7. Keep shared knowledge in Team research",
+      "paragraphs": [
+        "Team research preserves prospect notes and decisions so staff do not have to repeat the same investigation. Decisions such as pursue, cultivate, monitor, or do not pursue explain what the team wants to do next.",
+        "A research review date is a reminder to revisit a prospect, not an official application deadline. Exclusions are team preferences; they are separate from the funder’s eligibility rules."
+      ],
+      "steps": [
+        "Read existing notes before investigating a funder.",
+        "Add what you learned and choose a useful next step.",
+        "Keep private contact details and internal notes within your authorized workspace."
+      ],
+      "link": {
+        "href": "/research",
+        "label": "Open Team research"
+      }
+    },
+    {
+      "id": "watch",
+      "title": "8. Review Foundation watch when available",
+      "paragraphs": [
+        "If your sidebar includes Foundation watch, it separates actionable opportunities, upcoming openings, contacts to investigate, important source changes, and approaching deadlines.",
+        "Its research inbox contains leads that still need verification. A newly discovered lead is new to this workspace, not necessarily newly announced. Empty report sections mean no stored records meet those criteria.",
+        "You can save a review decision, add notes, or create an unverified opportunity after identifying a real official funding program. Creating the record does not confirm it is open."
+      ],
+      "steps": [],
+      "link": null
+    },
+    {
+      "id": "search",
+      "title": "9. Use Data sources to understand each search",
+      "paragraphs": [
+        "Data sources shows configured sources, search controls, recent activity, and errors. Search now requests a run; check the completed result rather than assuming every source succeeded.",
+        "GrantIQ checks connected sources. Grants.gov supplies government opportunities, approved pages provide configured website information, and historical filing research helps identify funders. Listing-page collection and filing refresh controls appear where enabled.",
+        "A partial result means some collection succeeded and some did not. Existing saved work remains useful while a source problem is investigated."
+      ],
+      "steps": [
+        "Open Data sources and review the latest completed run.",
+        "Use Search now when you need a fresh check.",
+        "Read any partial-result or failure message.",
+        "Enable recurring searches only after confirming a successful run and the available schedule."
+      ],
+      "link": {
+        "href": "/sources",
+        "label": "Open Data sources"
+      }
+    },
+    {
+      "id": "connections",
+      "title": "10. Know what automatic searching needs",
+      "paragraphs": [
+        "Scheduled searches require the application to be running with an internet connection. On a local computer, keep the computer awake and GrantIQ open. Hosted searches require an active hosting service.",
+        "An API key is a private access credential for a connected information service. An administrator configures it in private server settings. Do not paste keys into research notes or GitHub.",
+        "Broader web search requires its configured provider connection. Candid access must be confirmed and connected separately; having a browser login does not automatically connect it to GrantIQ.",
+        "The matching model compares descriptions. It does not verify facts or replace staff judgment. No paid conversational AI service is required by the current matching implementation."
+      ],
+      "steps": [],
+      "link": null
+    },
+    {
+      "id": "data",
+      "title": "11. Save, export, and protect your work",
+      "paragraphs": [
+        "The database remembers your profile, collected information, research decisions, and application progress. GitHub stores the application code; it is not a backup of the staff workspace.",
+        "CSV export creates a spreadsheet-friendly opportunity list with selected tracking fields. It does not contain the entire database or all research and verification history.",
+        "Local and hosted copies can contain different records. Ask the administrator which workspace is current and who handles backups before switching computers or deployments."
+      ],
+      "steps": [
+        "Save your changes before leaving a form.",
+        "Use CSV export when you need a working list for a meeting.",
+        "Keep exports with staff notes in an appropriate private location."
+      ],
+      "link": null
+    },
+    {
+      "id": "routine",
+      "title": "12. A simple routine for your next session",
+      "paragraphs": [
+        "For example, if you are looking for support for school vision screenings, first confirm that program in the profile. Find a funder with relevant giving, check its current application route, and save a specific opportunity with an owner and next action."
+      ],
+      "steps": [
+        "Check the last search result.",
+        "Review a small number of promising funders or opportunities.",
+        "Confirm the official requirements for the best candidates.",
+        "Update research notes and the pipeline.",
+        "Leave a clear next step for yourself or a teammate."
+      ],
+      "link": null
+    }
+  ],
+  "credits": [
+    {
+      "name": "Jaime Soto and Ethan Chuang",
+      "role": "Application development and research tools."
+    },
+    {
+      "name": "Ashley Scott and Vision Is Priceless",
+      "role": "Program guidance, research priorities, and stakeholder feedback."
+    },
+    {
+      "name": "Nick",
+      "role": "Hosting suggestions."
+    }
+  ]
+}
